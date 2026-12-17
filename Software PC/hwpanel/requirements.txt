@@ -1,0 +1,9 @@
+pythonnet>=3.0.3
+openrgb-python>=0.2.15
+customtkinter>=5.2.2
+pystray>=0.19.5
+pillow>=10.0.0
+pyinstaller>=6.6.0
+pytest>=8.0.0
+ruff>=0.4.0
+black>=24.0.0

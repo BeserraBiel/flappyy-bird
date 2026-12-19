@@ -1,0 +1,42 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# Cache e artefatos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Empacotamento / PyInstaller / Inno Setup
+build/
+dist/
+*.egg-info/
+Output/
+
+# Binários e DLLs de terceiros (baixados separadamente pelo usuário)
+hwpanel/libs/*.dll
+hwpanel/libs/*.exe
+
+# Logs, relatórios de soak e arquivos temporários
+*.log
+soak_*.csv
+*.tmp
+*.bak
+
+# IDEs e SO
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
